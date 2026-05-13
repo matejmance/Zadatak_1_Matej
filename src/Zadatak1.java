@@ -12,12 +12,10 @@ public class Zadatak1 {
         int brojOstalo= brojPraznog;
 
         for(int i = 0 ; i < bezPraznog.length() ; i++){
-            char znak = bezPraznog.charAt(i);
-            boolean slovo = Character.isLetter(znak);
-            boolean broj = Character.isDigit(znak);
-            if(slovo == true){
+
+            if(Character.isLetter(bezPraznog.charAt(i))){
                 brojSlova = brojSlova + 1;
-            } else if (broj == true) {
+            } else if (Character.isDigit(bezPraznog.charAt(i))) {
                 brojBrojeva = brojBrojeva + 1;
             } else {
                 brojOstalo = brojOstalo + 1 ;
