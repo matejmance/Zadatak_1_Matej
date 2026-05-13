@@ -4,18 +4,16 @@ public class Zadatak1 {
         Scanner unos = new Scanner(System.in);
         String recenica = unos.nextLine();
 
-        String bezPraznog = recenica.replace(" ","");
-        int brojPraznog = recenica.length() - bezPraznog.length();
 
         int brojSlova = 0;
         int brojBrojeva = 0;
-        int brojOstalo= brojPraznog;
+        int brojOstalo= 0;
 
-        for(int i = 0 ; i < bezPraznog.length() ; i++){
+        for(int i = 0 ; i < recenica.length() ; i++){
 
-            if(Character.isLetter(bezPraznog.charAt(i))){
+            if(Character.isLetter(recenica.charAt(i))){
                 brojSlova = brojSlova + 1;
-            } else if (Character.isDigit(bezPraznog.charAt(i))) {
+            } else if (Character.isDigit(recenica.charAt(i))) {
                 brojBrojeva = brojBrojeva + 1;
             } else {
                 brojOstalo = brojOstalo + 1 ;
